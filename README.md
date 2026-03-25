@@ -1,2 +1,2 @@
 # hello
-This change is added directly on GitHub.
+This change is added directly on the GitHub.
